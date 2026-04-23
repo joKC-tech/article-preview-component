@@ -111,6 +111,7 @@ button {
     margin-inline-start: auto;
     padding: .5rem;
     background-color: var(--Light-Grayish-Blue);
+    cursor: pointer
 }
 
 button:hover {
