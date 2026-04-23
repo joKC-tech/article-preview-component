@@ -123,6 +123,10 @@ button:hover {
     z-index: 1;
 }
 
+#author-row {
+    position: relative;
+    anchor-name: --author-row;
+}
 
 .share-row {
     color: var(--White);
@@ -137,7 +141,11 @@ button:hover {
     border-radius: 0 0 .75rem .75rem;
     box-shadow: 2rem 0 0 0  var(--Very-Dark-Grayish-Blue), -2rem 0 0 0  var(--Very-Dark-Grayish-Blue), 2rem 1rem 0 0  var(--Very-Dark-Grayish-Blue), -2rem 1rem 0 0 var(--Very-Dark-Grayish-Blue);
     padding-block: 1.5rem .5rem;
-
+    position: absolute;
+    position-anchor: --author-row;
+    position-area: center center;
+    width: 100%;
+    margin: 3rem;
     
 }
 
@@ -149,19 +157,6 @@ button:hover {
     color: var(--Grayish-Blue)
 }
 
-#author-row {
-    position: relative;
-    anchor-name: --author-row;
-}
-
-
-.share-row {
-    position: fixed;
-    position-anchor: --author-row;
-    position-area: center center;
-    width: 100%;
-    margin: 3rem;
-} 
 
 
 
