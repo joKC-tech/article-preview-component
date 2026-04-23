@@ -195,7 +195,7 @@ button:hover {
 
 
     .share-row {
-        position: fixed;
+        position: absolute;
         position-anchor: --share-btn;
         position-area: top center;
         border-radius: .5rem;
